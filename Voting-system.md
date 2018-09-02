@@ -1,5 +1,3 @@
-# Voting system
-
 The voting system has multiple applications in Yooba.
 
 #### Producer election
